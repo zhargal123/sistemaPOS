@@ -96,3 +96,5 @@ ESP32 ведет таблицу посещаемости в течение за�
 Напечатали корпус, собрали схему в корпус
 <img width="960" height="1280" alt="2" src="https://github.com/user-attachments/assets/7457c4f4-1a7e-46cb-8d18-405c68d4166e" />
 <img width="1280" height="960" alt="3" src="https://github.com/user-attachments/assets/5e5c5d3c-1cb2-4925-9848-6dbeb2d1410b" />
+
+![Демонстрация работы](https://github.com/zhargal123/sistemaPOS/blob/main/assets/19397270178354.gif)
